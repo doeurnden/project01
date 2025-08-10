@@ -1,0 +1,449 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Loto, sans-serif;
+}
+
+.navbar {
+  height: 64px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  color: white;
+  position: fixed;
+  top: 0;
+  z-index: 1;
+}
+
+.navbar-responsive {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-links {
+  display: flex;
+  height: 100%;
+}
+
+.navbar-links > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: white;
+  text-decoration: none;
+  padding: 0 16px;
+  font-weight: 500;
+}
+
+.navbar-links > a:hover {
+  background-color: #cccccc;
+  color: black;
+}
+
+/* navbar responsive for mobile */
+.navbar-links1 {
+  width: 100%;
+  display: none;
+  position: absolute;
+  top: 0px; /* below the navbar */
+  left: 0;
+  z-index: 1;
+}
+
+.navbar-links1 > a {
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+}
+
+.navbar-links1 > a:hover {
+  background-color: #cccccc;
+  color: black;
+}
+
+.more-navbar-text {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.more-navbar-links {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: black;
+}
+
+.more-navbar-links a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar-hidden-icon {
+  display: none;
+  cursor: pointer;
+  padding: 0 16px;
+  height: 100%;
+}
+
+.navbar-hidden-icon:hover {
+  background-color: #cccccc;
+  color: black;
+}
+
+.navbar-search {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  padding: 0 16px;
+}
+
+.navbar-search:hover {
+  background-color: #cccccc;
+  color: black;
+  cursor: pointer;
+}
+
+/* slide show */
+.slide-show {
+  margin-top: 64px;
+  /* position: static; */
+}
+
+.slide {
+  position: relative;
+}
+
+.img {
+  width: 100%;
+}
+
+.slide-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+}
+
+/* the band  */
+.band-container {
+  max-width: 1200px;
+  padding: 4rem 1rem;
+  margin: 0 auto;
+}
+
+.content > h1,
+h4 {
+  text-align: center;
+}
+
+.content > h1 {
+  margin: 10px 0;
+}
+
+.content > h4 {
+  margin: 15px 0;
+  text-align: center;
+}
+
+.content > p {
+  text-align: justify;
+  margin: 15px 0;
+  line-height: 1.5;
+}
+
+.band-memeber {
+  padding: 2rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+.member > p {
+  margin: 16px 0;
+  text-align: center;
+}
+
+/* tour-date */
+.tour-date {
+  width: 100%;
+  color: white;
+  background-color: black;
+}
+
+.tour-date-header {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tour-date-title {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.tour-date-title > p {
+  text-align: center;
+}
+
+.tour-date-months {
+  width: 100%;
+}
+
+.tour-date-months ul {
+  list-style: none;
+  padding: 0;
+  background-color: white;
+  color: black;
+}
+
+.tour-date-months ul li {
+  padding: 1rem;
+  border-bottom: 1px solid black;
+  display: flex;
+  justify-content: space-between;
+}
+
+.tour-date-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tour-date-content-item {
+  width: 30%;
+  color: black;
+  background-color: white;
+}
+
+.tour-date-content-item img {
+  width: 100%;
+}
+
+.tour-date-content-item h3,
+h4,
+p {
+  padding: 1rem;
+  text-align: start;
+}
+
+.tour-date-content-item button {
+  margin: 1rem;
+  padding: 1rem 2rem;
+  background-color: black;
+  color: white;
+  border: none;
+}
+
+.tour-date-content-item button:hover {
+  background-color: #cccccc;
+  color: black;
+  cursor: pointer;
+}
+
+/* contact */
+
+.contact {
+  width: 100%;
+  padding: 4rem 1rem;
+}
+
+.contact-header {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-header > h1 {
+  margin: 10px 0;
+}
+
+.contact-header > p {
+  text-align: center;
+}
+
+.contact-content {
+  display: flex;
+  justify-content: space-around;
+  align-items: start;
+  max-width: 1200px;
+  margin: 2rem auto;
+}
+
+.contact-info {
+  width: 50%;
+}
+
+.contact-info > div {
+  margin: 1rem 0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-form {
+  width: 50%;
+}
+
+.contact-form-input {
+  width: 100%;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.contact-form-input > input {
+  width: 50%;
+  padding: 1rem;
+}
+
+.contact-form-textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.contact-form-textarea > textarea {
+  width: 100%;
+  padding: 1rem;
+}
+
+.contact-form-button {
+  width: 100%;
+  display: flex;
+  justify-content: end;
+}
+
+.contact-form-button > button {
+  padding: 0.8rem 2rem;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.contact-form-button > button:hover {
+  background-color: #cccccc;
+  color: black;
+  cursor: pointer;
+}
+
+/* map */
+.map {
+  width: 100%;
+}
+
+.map img {
+  width: 100%;
+}
+
+/* footer */
+.footer {
+  width: 100%;
+  margin: 3rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-text > p {
+  text-align: center;
+}
+
+.footer-icons > a {
+  text-decoration: none;
+}
+
+.footer-icons > a svg {
+  width: 24px;
+  height: 24px;
+  margin: 0 8px;
+}
+
+@media screen and (max-width: 500px) {
+  .navbar {
+    align-items: center;
+  }
+
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-links1.show {
+    display: flex;
+    flex-direction: column;
+    margin-top: 64px;
+    background-color: black;
+  }
+
+  .navbar-hidden-icon {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+  }
+
+  /* .band-memeber */
+  .band-memeber {
+    flex-direction: column;
+    /* align-items: center; */
+  }
+
+  .tour-date-header{
+    padding: 1rem;
+  }
+
+  /* tour-date-content */
+  .tour-date-content{
+    flex-direction: column;
+    /* align-items: center; */
+    padding: 1rem;
+  }
+
+  .tour-date-content-item{
+    width: 100%;
+    /* margin-bottom: 1rem; */
+  }
+
+  .contact-content {
+    flex-direction: column;
+    /* align-items: center; */
+  }
+
+  .contact-info {
+    width: 100%;
+    /* margin-bottom: 2rem; */
+  }
+
+  .contact-form{
+    width: 100%;
+    margin-top: 1rem;
+    padding-top: 1rem;
+  }
+  
+  .contact-form-input {
+    flex-direction: column;
+  }
+
+  .contact-form-input > input {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
